@@ -1,0 +1,42 @@
+[
+  {
+    "title": "1. Substructural Type Systems",
+    "file": "chapters/01-substructural.md"
+  },
+  {
+    "title": "2. Dependent Types",
+    "file": "chapters/02-dependent.md"
+  },
+  {
+    "title": "3. Effect Types and Region-Based Memory Management",
+    "file": "chapters/03-effects-and-regions.md"
+  },
+  {
+    "title": "4. Typed Assembly Language",
+    "file": "chapters/04-typed-assembly.md"
+  },
+  {
+    "title": "5. Proof-Carrying Code",
+    "file": "chapters/05-proof-carrying-code.md"
+  },
+  {
+    "title": "6. Logical Relations and a Case Study in Equivalence Checking",
+    "file": "chapters/06-logical-relations.md"
+  },
+  {
+    "title": "7. Typed Operational Reasoning",
+    "file": "chapters/07-operational-reasoning.md"
+  },
+  {
+    "title": "8. Design Considerations for ML-Style Module Systems",
+    "file": "chapters/08-module-systems.md"
+  },
+  {
+    "title": "9. Type Definitions",
+    "file": "chapters/09-type-definitions.md"
+  },
+  {
+    "title": "10. The Essence of ML Type Inference",
+    "file": "chapters/10-ml-inference.md"
+  }
+]
